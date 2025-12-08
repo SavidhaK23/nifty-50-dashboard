@@ -1,4 +1,4 @@
-nifty-50-dashboard
+##Nifty-50-dashboard
 A market analytics dashboard that provides real-time insights into the NIFTY50 index using price trends, volatility, sector rotation, and momentum indicators — helping users quickly assess market sentiment and identify trade-relevant opportunities.
 
 🔗 **Live Project:** https://v0.app/chat/nifty-50-dashboard-qYWB3i3SWXw  
