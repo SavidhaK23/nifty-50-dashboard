@@ -1,4 +1,4 @@
-# 📈 NIFTY50 Trading Analytics Dashboard
+<img width="740" height="164" alt="image" src="https://github.com/user-attachments/assets/8e019e27-b89f-4593-a719-aa16d4b41ec6" /># 📈 NIFTY50 Trading Analytics Dashboard
 
 A market analytics dashboard that provides real-time insights into the NIFTY50 index using price trends, volatility, sector rotation, and momentum indicators — helping users quickly assess market sentiment and identify trade-relevant opportunities.
 
@@ -23,7 +23,7 @@ A market analytics dashboard that provides real-time insights into the NIFTY50 i
 
 ## 📊 Dashboard Preview
 
-![Dashboard Screenshot](screenshots/market-overview.png)
+![Dashboard Screenshot](nifty50_pic.png)
 
 *(Add your screenshot inside a `/screenshots` folder and update the path)*
 
